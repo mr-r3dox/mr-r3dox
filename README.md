@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:052e16,75:065f46,100:d4af37&height=220&section=header&text=MR.R3DOX&fontSize=82&fontColor=00ff9d&animation=fadeIn&fontAlignY=38&desc=%5B%20root%40bangladesh%20%5D%20%E2%80%94%20access%20granted&descAlignY=62&descSize=20&descColor=d4af37" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:052e16,75:065f46,100:d4af37&height=220&section=header&text=MR.R3DOX&fontSize=82&fontColor=00ff9d&animation=fadeIn&fontAlignY=38&desc=%5B%20root%40bangladesh%20%5D%20%E2%80%94%20access%20granted&descAlignY=62&descSize=20&descColor=d4af37" width="100%"/><br/><img src="https://img.shields.io/badge/%E2%9A%A0_WARNING-UNAUTHORIZED_ACCESS_WILL_BE_TRACED-ff0033?style=for-the-badge&labelColor=000000&color=ff0033" alt="⚠ WARNING: UNAUTHORIZED ACCESS WILL BE TRACED"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=00FF9D&center=true&vCenter=true&width=820&lines=%24+sudo+whoami+%E2%86%92+MR.R3DOX;%24+nmap+-sV+quilvixa.xyz+nexora-ai+maskchat-bd;%24+./exploit.sh+--target%3Dboredom+--payload%3Dshipping;%24+status%3A+ONLINE+%7C%7C+building+in+the+dark" alt="terminal"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=00FF9D&center=true&vCenter=true&width=820&lines=%24+sudo+whoami+%E2%86%92+MR.R3DOX;%24+nmap+-sV+quilvixa.xyz+nexora-ai+maskchat-bd;%24+./exploit.sh+--target%3Dboredom+--payload%3Dshipping;%24+status%3A+ONLINE+%7C%7C+building+in+the+dark;%24+./trace.sh+--you+%E2%86%92+location+found" alt="terminal"/>
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff9d?style=for-the-badge&labelColor=000000" />
 <img src="https://img.shields.io/badge/ACCESS-ROOT-d4af37?style=for-the-badge&labelColor=000000" />
@@ -93,6 +93,7 @@ r3dox@bangladesh:~$ ls -la /usr/bin | grep -E "php|node|rust|kotlin"
 ┌──(r3dox@bangladesh)-[~]
 └─$ echo $MOTTO
 "Build in silence. Ship in public. Let the work talk."
+[⚠] You are being watched. Every click is logged.
 
 ┌──(r3dox@bangladesh)-[~]
 └─$ logout
