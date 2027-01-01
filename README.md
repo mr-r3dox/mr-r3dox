@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=1600&pause=500&color=FF0033&center=true&vCenter=true&width=900&lines=%E2%9A%A0+WARNING%3A+UNAUTHORIZED+ACCESS+WILL+BE+TRACED+%E2%9A%A0;%E2%9A%A0+YOU+ARE+BEING+WATCHED+%E2%9A%A0;%24+./trace.sh+--you+%E2%86%92+location+found" alt="warning"/>
 
+<img src="https://media.giphy.com/media/YQitE4YNQNahy/giphy.gif" width="720" alt="matrix rain"/>
+
 <img src="https://github.com/MRVIVEK-CODER/Decompiler/raw/main/106824690-8dd73a00-66ad-11eb-89e2-53e13ac6f594.gif" width="720" alt="hacker terminal"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=700&color=00FF9D&center=true&vCenter=true&width=820&lines=%24+sudo+whoami+%E2%86%92+MR.R3DOX;%24+nmap+-sV+quilvixa.xyz+nexora-ai+maskchat-bd;%24+./exploit.sh+--target%3Dboredom+--payload%3Dshipping;%24+status%3A+ONLINE+%7C%7C+building+in+the+dark" alt="terminal"/>
@@ -80,6 +82,14 @@ zone-royale = 3D battle royale, Dhaka map
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mr-r3dox&theme=tokyonight&hide_border=true&background=000000&ring=00ff9d&fire=ff0033&currStreakLabel=00ff9d&sideLabels=c9d1d9&dates=8b949e" height="170"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mr-r3dox&bg_color=000000&color=00ff9d&line=ff0033&point=ffffff&area=true&hide_border=true&custom_title=ACTIVITY%20LOG" width="100%"/>
+
+</div>
+
+## `>_` CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/mr-r3dox/mr-r3dox/output/github-contribution-grid-snake-dark.svg" alt="snake eating contributions" width="100%"/>
 
 </div>
 
